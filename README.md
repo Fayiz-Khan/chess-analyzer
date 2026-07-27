@@ -10,6 +10,11 @@ Rather than simply labeling moves as mistakes or blunders, Chess Analyzer explai
   src="docs/assets/dashboard.png"
 />
 
+## Demo
+
+https://github.com/user-attachments/assets/99350e1b-4624-49b1-9d30-17bd97a93624
+
+For a deeper look, **[watch the full project walkthrough on YouTube →](https://youtu.be/Mrz8kCFh6zE)**
 
 ---
 
